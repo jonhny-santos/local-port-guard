@@ -1,0 +1,16 @@
+﻿# Compilação PyInstaller
+build/
+dist/
+*.spec
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.class
+.venv/
+venv/
+
+# Chaves API locais (AbuseIPDB / VirusTotal) e relatórios
+threat_intel_config.json
+port_guard_*.json
+port_guard_*.html
